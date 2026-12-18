@@ -1,0 +1,6 @@
+{
+  "name": "Piksel Vuruş — Çok Oyunculu 3D Taktik FPS & Sunucu Paneli",
+  "description": "Özel sunucu paneli, sv_cheats ve anti-cheat köprüsü, 10 harita, 10+ silah kaplaması, eğlence modları, mod editörü, emanetli pazar yeri ve klan sistemine sahip tamamen Türkçe 3D piksel çok oyunculu FPS oyunu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

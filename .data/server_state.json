@@ -1,0 +1,273 @@
+{
+  "customModes": [
+    {
+      "id": "custom_lowgrav_awp",
+      "name": "Uzayda AWP Düellosu",
+      "author": "KaptanBora",
+      "description": "Düşük yerçekimi, yüksek hız ve sadece AWP ile havada nişan alma.",
+      "allowedWeapons": [
+        "awp"
+      ],
+      "headScale": 1.2,
+      "wallhackEnabled": false,
+      "gravity": 350,
+      "moveSpeedMult": 1.35,
+      "playerHp": 100,
+      "infiniteAmmo": true,
+      "ratings": [
+        5,
+        5,
+        4,
+        5
+      ],
+      "avgRating": 4.8,
+      "plays": 142,
+      "createdAt": 1797337032656
+    },
+    {
+      "id": "custom_turbo_deagle_bighead",
+      "name": "Turbo Koca Kafa Deagle",
+      "author": "ValkyrieTR",
+      "description": "Devasa kafalar, hızlı koşu ve tek kurşunla deviren Desert Eagle.",
+      "allowedWeapons": [
+        "deagle"
+      ],
+      "headScale": 2.5,
+      "wallhackEnabled": false,
+      "gravity": 700,
+      "moveSpeedMult": 1.25,
+      "playerHp": 100,
+      "infiniteAmmo": false,
+      "ratings": [
+        5,
+        4,
+        5,
+        4
+      ],
+      "avgRating": 4.5,
+      "plays": 98,
+      "createdAt": 1797423432656
+    },
+    {
+      "id": "custom_xray_ak",
+      "name": "X-Ray AK-47 Baskını",
+      "author": "DemirPençe",
+      "description": "Duvar arkası görüş açık, 150 HP zırhlı AK-47 çatışması.",
+      "allowedWeapons": [
+        "ak47",
+        "he_grenade"
+      ],
+      "headScale": 1,
+      "wallhackEnabled": true,
+      "gravity": 800,
+      "moveSpeedMult": 1,
+      "playerHp": 150,
+      "infiniteAmmo": false,
+      "ratings": [
+        4,
+        4,
+        5
+      ],
+      "avgRating": 4.3,
+      "plays": 67,
+      "createdAt": 1797509832656
+    }
+  ],
+  "marketListings": [
+    {
+      "id": "mkt_1",
+      "skinId": "skin_gold_dragon",
+      "sellerName": "KaptanBora",
+      "price": 1550,
+      "status": "satista",
+      "createdAt": 1797581832656
+    },
+    {
+      "id": "mkt_2",
+      "skinId": "skin_glacier_crystal",
+      "sellerName": "BuzKralı",
+      "price": 920,
+      "status": "satista",
+      "createdAt": 1797589032656
+    },
+    {
+      "id": "mkt_3",
+      "skinId": "skin_volcanic_ember",
+      "sellerName": "DemirPençe",
+      "price": 1400,
+      "status": "satista",
+      "createdAt": 1797594432656
+    }
+  ],
+  "guilds": [
+    {
+      "id": "guild_anadolu",
+      "name": "Anadolu Kartalları",
+      "tag": "ANK",
+      "description": "Rekabetçi 5v5 taktik oyun ve klan savaşları topluluğu.",
+      "wins": 18,
+      "losses": 4,
+      "elo": 1840,
+      "members": [
+        {
+          "name": "KaptanBora",
+          "role": "Lider",
+          "contribution": 420
+        },
+        {
+          "name": "ValkyrieTR",
+          "role": "Subay",
+          "contribution": 310
+        },
+        {
+          "name": "BuzKralı",
+          "role": "Üye",
+          "contribution": 195
+        }
+      ]
+    },
+    {
+      "id": "guild_bozkurt",
+      "name": "Kuzey Muhafızları",
+      "tag": "KZM",
+      "description": "Keskin nişancı ağırlıklı disiplinli FPS klanı.",
+      "wins": 14,
+      "losses": 6,
+      "elo": 1690,
+      "members": [
+        {
+          "name": "DemirPençe",
+          "role": "Lider",
+          "contribution": 380
+        },
+        {
+          "name": "GölgeAvcı",
+          "role": "Üye",
+          "contribution": 210
+        }
+      ]
+    }
+  ],
+  "guildWars": [
+    {
+      "id": "war_1",
+      "challengerGuild": "Anadolu Kartalları",
+      "defenderGuild": "Kuzey Muhafızları",
+      "mapId": "dust_fort",
+      "scoreA": 16,
+      "scoreB": 12,
+      "status": "tamamlandı",
+      "winner": "Anadolu Kartalları",
+      "createdAt": 1797509832656
+    }
+  ],
+  "leaderboard": [
+    {
+      "name": "KaptanBora",
+      "kills": 412,
+      "deaths": 198,
+      "headshots": 188,
+      "wins": 31,
+      "rating": 2140,
+      "guildTag": "ANK"
+    },
+    {
+      "name": "ValkyrieTR",
+      "kills": 365,
+      "deaths": 189,
+      "headshots": 164,
+      "wins": 27,
+      "rating": 1985,
+      "guildTag": "ANK"
+    },
+    {
+      "name": "DemirPençe",
+      "kills": 319,
+      "deaths": 204,
+      "headshots": 141,
+      "wins": 22,
+      "rating": 1820,
+      "guildTag": "KZM"
+    },
+    {
+      "name": "BuzKralı",
+      "kills": 274,
+      "deaths": 192,
+      "headshots": 112,
+      "wins": 19,
+      "rating": 1690,
+      "guildTag": "ANK"
+    },
+    {
+      "name": "GölgeAvcı",
+      "kills": 230,
+      "deaths": 185,
+      "headshots": 96,
+      "wins": 15,
+      "rating": 1540,
+      "guildTag": "KZM"
+    },
+    {
+      "name": "KomutanEfe",
+      "kills": 0,
+      "deaths": 0,
+      "headshots": 0,
+      "wins": 1,
+      "rating": 1235
+    }
+  ],
+  "matchHistory": [
+    {
+      "id": "match_1797596253020",
+      "mapName": "Tozlu Kale",
+      "modeName": "Klasik Karışık",
+      "kills": 0,
+      "deaths": 0,
+      "headshots": 0,
+      "score": 0,
+      "won": true,
+      "svCheatsUsed": false,
+      "playedAt": 1797596253020
+    },
+    {
+      "id": "m_seed_1",
+      "mapName": "Tozlu Kale",
+      "modeName": "Klasik Karışık",
+      "kills": 18,
+      "deaths": 7,
+      "headshots": 9,
+      "score": 2450,
+      "won": true,
+      "svCheatsUsed": false,
+      "playedAt": 1797589032657
+    },
+    {
+      "id": "m_seed_2",
+      "mapName": "Neon Metro",
+      "modeName": "Bigger Head Modu",
+      "kills": 24,
+      "deaths": 9,
+      "headshots": 19,
+      "score": 3120,
+      "won": true,
+      "svCheatsUsed": false,
+      "playedAt": 1797592632657
+    }
+  ],
+  "chats": [
+    {
+      "id": "chat_1",
+      "channel": "genel",
+      "sender": "KaptanBora",
+      "text": "Selam beyler, Tozlu Kale odası açık! Only Deagle atacak var mı?",
+      "timestamp": 1797595932657
+    },
+    {
+      "id": "chat_2",
+      "channel": "genel",
+      "sender": "ValkyrieTR",
+      "text": "Geliyorum, Bigger Head modu da açalım sonra.",
+      "timestamp": 1797596052657
+    }
+  ]
+}
